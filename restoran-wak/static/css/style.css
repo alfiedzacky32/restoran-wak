@@ -1,0 +1,225 @@
+/* ===== GLOBAL ===== */
+body {
+    min-height: 100vh;
+    background: radial-gradient(
+        circle at center,
+        #fadc9a 0%,
+        #f2d275 40%,
+        #c08429 100%
+    );
+    font-family: 'Inter', sans-serif;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+    background-color: #5a2d0c;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.navbar-brand {
+    font-family: 'DM Serif Display', serif;
+    letter-spacing: 1px;
+    font-size: 28px;
+    color: #ffffff !important;
+    letter-spacing: 1px;
+    font-size: 1.3rem;
+}
+
+/* ===== SECTION TITLE ===== */
+.section-title {
+    font-family: 'DM Serif Display', serif;
+    font-size: 32px;
+    letter-spacing: 1px;
+    font-weight: 700;
+    margin: 60px 0 30px;
+    color: #4b2e2e;
+    text-align: center;
+    position: relative;
+}
+
+.section-title::after {
+    content: "";
+    width: 60px;
+    height: 3px;
+    background: #5a2d0c;
+    display: block;
+    margin: 10px auto 0;
+    border-radius: 2px;
+}
+
+/* ===== CARD ===== */
+.card {
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+    overflow: hidden;
+    background: #f2ead5;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+.card img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+.card-title {
+    font-weight: 600;
+}
+
+.price {
+    font-family: 'DM Serif Display', serif;
+    letter-spacing: 1px;
+    font-size: 18px;
+    font-weight: 700;
+    color: #6b3e26;
+    margin-bottom: 15px;
+}
+
+/* ===== QUANTITY ===== */
+.input-group {
+    max-width: 160px;
+    margin: 0 auto;
+}
+
+.quantity-input {
+    border-left: 0;
+    border-right: 0;
+}
+
+.btn-minus,
+.btn-plus {
+    font-weight: bold;
+    width: 40px;
+}
+
+.btn-minus:hover,
+.btn-plus:hover {
+    background-color: #5a2d0c;
+    color: white;
+}
+
+/* ===== BUTTON ORDER ===== */
+.btn-order {
+    background-color: #5a2d0c;
+    border: none;
+    transition: 0.3s ease;
+}
+
+.btn-order:hover {
+    background-color: #3d1f09;
+    transform: scale(1.05);
+}
+
+
+/* ===== CAROUSEL ===== */
+.carousel-inner {
+    border-radius: 20px;
+}
+
+.carousel-item img {
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: rgba(0,0,0,0.5);
+    border-radius: 50%;
+    padding: 15px;
+}
+
+.menu-item {
+    font-size: 1.1rem;
+    letter-spacing: 1px;
+    font-weight: 600;
+    font-family: 'DM Serif Display', serif;
+}
+
+.menu-price {
+    font-size: 1rem;
+    letter-spacing: 1px;
+    font-weight: 500;
+    color: #6b3e26;
+}
+.input-group .btn-outline-secondary {
+    background-color: #3e5626;       /* coklat gelap tema restoran */
+    color: #fff;                     /* teks putih */
+    border: none;                     /* hilangkan border default */
+    font-weight: bold;
+    font-size: 5rem;
+    width: 40px;                     /* persegi */
+    height: 40px;
+    border-radius: 10px;
+    transition: all 0.2s ease;
+}
+
+.input-group .btn-outline-secondary:hover {
+    background-color: #3e5626;      /* lebih gelap saat hover */
+    transform: scale(1.1);           /* efek sedikit membesar */
+}
+.quantity-input {
+    text-align: center;
+    font-weight: bold;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    height: 40px;                     /* sama tinggi dengan tombol */
+}
+.result-box {
+    background: #f2ead5; /* putih bersih */
+    padding: 40px;
+    border-radius: 20px;
+    margin-top: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); /* shadow halus */
+    transition: transform 0.2s ease;
+}
+
+.result-box:hover {
+    transform: translateY(-5px); /* efek hover ringan */
+}
+
+.result-box h4 {
+    font-family: 'DM Serif Display', serif; /* elegant font */
+    letter-spacing: 1px;
+    font-weight: normal;
+    font-size: 1.6rem;
+    color: #5a2d0c; /* warna tema */
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.result-box ul.list-group {
+    border: none; /* hilangkan border default list-group */
+}
+
+.result-box ul.list-group li {
+    background: #f1f0e5; /* sedikit krem, soft */
+    border: none;
+    margin-bottom: 10px;
+    border-radius: 12px;
+    padding: 12px 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'DM Serif Display', serif;
+    letter-spacing: 1px;
+    font-weight: 500;
+    color: #4b2e2e;
+}
+
+.result-box h5 {
+    font-family: 'DM Serif Display', serif;
+    letter-spacing: 1px;
+    font-weight: bold;
+    font-size: 1.4rem;
+    text-align: right;
+    color: #3d1f09;
+}
